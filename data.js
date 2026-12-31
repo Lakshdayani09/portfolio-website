@@ -149,9 +149,9 @@ window.PORTFOLIO_DATA = {
         { value: "3", label: "Studio verticals" }
       ],
       links: {
-        github: "", // PLACEHOLDER: GitHub repo URL
+        github: "https://github.com/Lakshdayani09/VaaniDesk-Agent",
         liveApi: "", // Optional live studio URL
-        demoVideo: "" // PLACEHOLDER: Demo video URL (YouTube / Loom / MP4)
+        demoVideo: "" // Demo video coming soon
       }
     },
     {
@@ -183,7 +183,7 @@ window.PORTFOLIO_DATA = {
         { value: "Docker", label: "Containerized" }
       ],
       links: {
-        github: "", // PLACEHOLDER: GitHub repo URL
+        github: "https://github.com/Lakshdayani09/Rag-resume-analyzer",
         liveApi: "https://resume-rag-api-xz8z.onrender.com/docs",
         demoVideo: "" // Demo video coming soon
       }

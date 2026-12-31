@@ -15,7 +15,7 @@ A clean, responsive, zero-build, **Vercel-ready** portfolio website built for **
 Open `data.js` and update any empty string (`""`) slots:
 
 1. **Social Links (`profile.links`)**: **LinkedIn** and **GitHub** are already configured. Add your **LeetCode** profile URL when ready.
-2. **Project Links (`projects[].links`)**: **Resume RAG Analyzer** is linked to your Render Live API (`https://resume-rag-api-xz8z.onrender.com/docs`), and **Sign Language Recognition System**, **Stock Market Predictions**, and **3D Model Construction Model** are linked to their GitHub repositories. Add remaining GitHub repo URLs and **Demo Video** URLs (YouTube, Loom, or `.mp4`) once recorded.
+2. **Project Links (`projects[].links`)**: **Resume RAG Analyzer** is linked to both your Render Live API (`https://resume-rag-api-xz8z.onrender.com/docs`) and GitHub repo (`Rag-resume-analyzer`), and **Vaani Desk**, **Sign Language Recognition System**, **Stock Market Predictions**, and **3D Model Construction Model** are all linked to their GitHub repositories. Add remaining GitHub repo URLs (**GoldiCash**, **MyAstroTalk**) and **Demo Video** URLs (YouTube, Loom, or `.mp4`) once recorded.
 3. **Profile Photo**: Save your headshot to `assets/headshot.jpg` and set `profile.headshotUrl = "assets/headshot.jpg"`.
 4. **PDF Résumé**: Save your PDF to `assets/Laksh_Dayani_Resume.pdf` and set `profile.resumePdfUrl = "assets/Laksh_Dayani_Resume.pdf"`. (Until set, the Résumé modal renders a crisp printable HTML résumé.)
 5. **All 7 Projects Included**: All 5 résumé projects plus 2 AI/Python GitHub projects (**Stock Market Predictions** and **3D Model Construction Model**).

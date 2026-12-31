@@ -998,11 +998,11 @@
 
     if (q.includes("vaani") || q.includes("voice") || q.includes("guardrail")) {
       const p = DATA.projects.find((x) => x.id === "vaani-desk");
-      return `${p.title} (${p.tech.join(", ")})\n• ${p.bullets.join("\n• ")}`;
+      return `${p.title} (${p.tech.join(", ")})\n• ${p.bullets.join("\n• ")}\n\nGitHub: ${p.links.github}`;
     }
     if (q.includes("rag") || q.includes("resume analyzer") || q.includes("render") || q.includes("chromadb")) {
       const p = DATA.projects.find((x) => x.id === "resume-rag-analyzer");
-      return `${p.title} — Live API (${p.tech.join(", ")})\n• ${p.bullets.join("\n• ")}\n\nLive API: ${p.links.liveApi}`;
+      return `${p.title} — Live API (${p.tech.join(", ")})\n• ${p.bullets.join("\n• ")}\n\nLive API: ${p.links.liveApi}\nGitHub: ${p.links.github}`;
     }
     if (q.includes("stock") || q.includes("market") || q.includes("yfinance") || q.includes("plotly")) {
       const p = DATA.projects.find((x) => x.id === "stock-market-predictions");
