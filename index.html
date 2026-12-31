@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laksh Dayani — AI Agent &amp; Automation Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Laksh Dayani — AI Agent & Automation Engineer, Python/Django & Android Developer from Surat, Gujarat, India. Featuring Vaani Desk, Resume RAG Analyzer, Sign Language Recognition System, Stock Market Predictions, 3D Model Construction Model, GoldiCash App, and MyAstroTalk App."
+  />
+  <meta property="og:title" content="Laksh Dayani — AI Agent & Automation Engineer" />
+  <meta
+    property="og:description"
+    content="Computer Engineering graduate building reliable AI agents, RAG APIs, and production Android apps."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Avoid theme flash before CSS renders -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Inter, Sora, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ── Navigation Bar ──────────────────────────────────────────────────── -->
+  <header class="site-header" id="site-header">
+    <div class="container-page header-inner">
+      <a href="#top" class="brand-link display" id="nav-brand">Laksh Dayani</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle dark/light theme"
+        ></button>
+        <button
+          type="button"
+          class="btn-outline btn-sm"
+          data-open-resume
+        >Résumé</button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        ></button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Credentials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── Hero Section ────────────────────────────────────────────────────── -->
+    <section id="top" class="hero-section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container-page">
+        <div class="hero-layout">
+          <div class="reveal is-visible">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-role-pill">AI Agent &amp; Automation Engineer</span>
+            </div>
+
+            <h1 class="hero-title display" id="hero-title"></h1>
+            <p class="hero-subtitle" id="hero-subtitle"></p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn-primary" id="hero-cta-projects">
+                View projects
+              </a>
+              <a href="#contact" class="btn-outline">Get in touch</a>
+            </div>
+
+            <div class="hero-social-row" id="hero-social-row"></div>
+          </div>
+
+          <div class="portrait-wrap reveal is-visible">
+            <div class="portrait-halo" aria-hidden="true"></div>
+            <div class="portrait-frame" id="hero-portrait"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── About & Education ───────────────────────────────────────────────── -->
+    <section id="about" class="section-p">
+      <div class="container-page">
+        <div class="about-layout">
+          <div class="reveal">
+            <span class="eyebrow">About</span>
+            <h2 class="section-heading display" id="about-title"></h2>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+
+            <h3 class="sub-eyebrow edu-heading">Education</h3>
+            <ul class="edu-list" id="education-list"></ul>
+          </div>
+
+          <div class="highlights-col reveal" id="highlights-col"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── Experience ──────────────────────────────────────────────────────── -->
+    <section id="experience" class="section-p">
+      <div class="container-page">
+        <div class="reveal">
+          <span class="eyebrow">Experience</span>
+          <h2 class="section-heading display">Where I've worked.</h2>
+        </div>
+
+        <ol class="exp-list" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── Projects (with AI & ML / Android Category Filter Tabs) ─────────── -->
+    <section id="projects" class="section-p">
+      <div class="container-page">
+        <div class="projects-header-row reveal">
+          <div>
+            <span class="eyebrow">Projects</span>
+            <h2 class="section-heading display">Selected work.</h2>
+            <p class="section-subtitle">
+              Click any card to read every detail from my resume, metrics, GitHub / Render API / demo video slots, and live preview where available.
+            </p>
+          </div>
+
+          <div
+            class="filter-tabs"
+            role="tablist"
+            aria-label="Filter projects by category"
+            id="project-filter-tabs"
+          ></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── Skills ──────────────────────────────────────────────────────────── -->
+    <section id="skills" class="section-p">
+      <div class="container-page">
+        <div class="reveal">
+          <span class="eyebrow">Skills</span>
+          <h2 class="section-heading display">Toolbox.</h2>
+          <p class="section-subtitle">
+            Languages, AI/ML frameworks, backend stacks, databases, dev tools, and operating systems from my resume.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── Certifications & Hackathons ─────────────────────────────────────── -->
+    <section id="achievements" class="section-p">
+      <div class="container-page">
+        <div class="reveal">
+          <span class="eyebrow">Credentials &amp; Achievements</span>
+          <h2 class="section-heading display">Certifications &amp; hackathons.</h2>
+        </div>
+
+        <h3 class="sub-eyebrow creds-sublabel first">Certifications</h3>
+        <div class="certs-grid" id="certifications-grid"></div>
+
+        <h3 class="sub-eyebrow creds-sublabel">Achievements &amp; Hackathons</h3>
+        <div class="hackathons-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ── Contact & Footer ────────────────────────────────────────────────── -->
+    <section id="contact" class="section-p">
+      <div class="container-page">
+        <div class="card contact-card reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="section-heading display">Let's build something.</h2>
+          <p class="contact-sub">
+            Seeking an AI Agent &amp; Automation Engineer role to build reliable automation for real business problems. Feel free to reach out by email, phone, or connect on LinkedIn, GitHub, and LeetCode.
+          </p>
+
+          <div class="copy-row" id="copy-row"></div>
+          <div class="contact-actions" id="contact-actions"></div>
+        </div>
+
+        <footer class="site-footer" id="site-footer">
+          <span id="footer-copy">© 2026 Laksh Dayani</span>
+          <span id="footer-location">Surat, Gujarat, India</span>
+          <span>Built for speed · Hosted on Vercel</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Project Detail Modal ──────────────────────────────────────────────── -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="pm-title"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title display" id="pm-title"></h2>
+          <p class="modal-subtitle" id="pm-subtitle"></p>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal="project-modal"
+          aria-label="Close project details"
+        ></button>
+      </div>
+      <div class="modal-body" id="pm-body"></div>
+    </div>
+  </div>
+
+  <!-- ── Résumé Modal ──────────────────────────────────────────────────────── -->
+  <div
+    class="modal-backdrop modal-backdrop--resume"
+    id="resume-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="rm-title"
+  >
+    <div class="modal-dialog modal-dialog--solid">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title display" id="rm-title">Résumé — Laksh Dayani</h2>
+          <p class="modal-subtitle">Press Esc or click outside to close</p>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn-primary btn-sm" id="resume-download-btn">
+            Download / Print
+          </button>
+          <button
+            type="button"
+            class="modal-close"
+            data-close-modal="resume-modal"
+            aria-label="Close résumé"
+          ></button>
+        </div>
+      </div>
+      <div class="resume-modal-body" id="resume-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ── AI Chat Assistant Drawer & FAB ────────────────────────────────────── -->
+  <aside
+    class="chat-drawer"
+    id="chat-drawer"
+    aria-label="Portfolio assistant chat"
+    aria-hidden="true"
+  >
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-avatar" id="chat-avatar" aria-hidden="true"></div>
+        <div>
+          <p class="chat-name display">Ask about Laksh</p>
+          <p class="chat-status">Resume-grounded assistant</p>
+        </div>
+      </div>
+      <button
+        type="button"
+        class="modal-close"
+        id="chat-close-btn"
+        aria-label="Close chat drawer"
+      ></button>
+    </div>
+
+    <div class="chat-messages" id="chat-messages"></div>
+
+    <form class="chat-input-bar" id="chat-form">
+      <textarea
+        id="chat-input"
+        class="chat-textarea"
+        rows="1"
+        placeholder="Ask anything about Laksh…"
+        aria-label="Ask anything about Laksh"
+      ></textarea>
+      <button
+        type="submit"
+        class="chat-send-btn"
+        id="chat-send-btn"
+        disabled
+        aria-label="Send message"
+      ></button>
+    </form>
+  </aside>
+
+  <button
+    type="button"
+    class="chat-fab"
+    id="chat-fab"
+    aria-label="Open portfolio assistant"
+    aria-expanded="false"
+  ></button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
