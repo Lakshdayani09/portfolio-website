@@ -531,7 +531,7 @@
       gmailComposeUrl
     )}" target="_blank" rel="noopener noreferrer" class="btn-primary">${
       ICONS.mail
-    }<span>Email me (Gmail)</span></a>` +
+    }<span>Email me</span></a>` +
     `<a href="${esc(
       mailtoUrl
     )}" class="btn-outline" data-copy-email-toast="${esc(
