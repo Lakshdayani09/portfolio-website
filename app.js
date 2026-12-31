@@ -187,7 +187,7 @@
         )}</span><span class="placeholder-dot" aria-hidden="true"></span></button>`;
       })
       .join("") +
-    `<a href="mailto:${esc(profile.email)}" class="social-link">${
+    `<a href="mailto:${esc(profile.email)}" class="social-link" data-copy-email-toast="${esc(profile.email)}">${
       ICONS.mail
     }<span>Email</span></a>` +
     `<a href="tel:${esc(profile.phone)}" class="social-link">${
@@ -196,7 +196,14 @@
 
   socialRow.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-placeholder-msg]");
-    if (btn) showToast(btn.getAttribute("data-placeholder-msg"));
+    if (btn) {
+      showToast(btn.getAttribute("data-placeholder-msg"));
+      return;
+    }
+    const mailLink = e.target.closest("[data-copy-email-toast]");
+    if (mailLink) {
+      copyText(mailLink.getAttribute("data-copy-email-toast"), null, "Email");
+    }
   });
 
   // Hero Portrait (photo if provided, otherwise editorial monogram)
@@ -512,10 +519,24 @@
     });
 
   const contactActions = document.getElementById("contact-actions");
+  const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    profile.email
+  )}&su=${encodeURIComponent("Opportunity for " + profile.name)}`;
+  const mailtoUrl = `mailto:${profile.email}?subject=${encodeURIComponent(
+    "Opportunity for " + profile.name
+  )}`;
+
   contactActions.innerHTML =
-    `<a href="mailto:${esc(profile.email)}" class="btn-primary">${
+    `<a href="${esc(
+      gmailComposeUrl
+    )}" target="_blank" rel="noopener noreferrer" class="btn-primary">${
       ICONS.mail
-    }<span>Email me</span></a>` +
+    }<span>Email me (Gmail)</span></a>` +
+    `<a href="${esc(
+      mailtoUrl
+    )}" class="btn-outline" data-copy-email-toast="${esc(
+      profile.email
+    )}"><span>Mail App</span></a>` +
     profile.links
       .map((l) =>
         isRealUrl(l.url)
@@ -533,7 +554,14 @@
 
   contactActions.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-placeholder-msg]");
-    if (btn) showToast(btn.getAttribute("data-placeholder-msg"));
+    if (btn) {
+      showToast(btn.getAttribute("data-placeholder-msg"));
+      return;
+    }
+    const mailLink = e.target.closest("[data-copy-email-toast]");
+    if (mailLink) {
+      copyText(mailLink.getAttribute("data-copy-email-toast"), null, "Email");
+    }
   });
 
   document.getElementById(

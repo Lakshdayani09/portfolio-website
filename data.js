@@ -355,6 +355,7 @@ window.PORTFOLIO_DATA = {
       items: [
         "Docker",
         "Render",
+        "Vercel",
         "VS Code",
         "PyCharm",
         "Jupyter Notebook",
