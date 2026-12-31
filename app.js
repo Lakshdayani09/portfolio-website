@@ -522,9 +522,6 @@
   const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
     profile.email
   )}&su=${encodeURIComponent("Opportunity for " + profile.name)}`;
-  const mailtoUrl = `mailto:${profile.email}?subject=${encodeURIComponent(
-    "Opportunity for " + profile.name
-  )}`;
 
   contactActions.innerHTML =
     `<a href="${esc(
@@ -532,11 +529,6 @@
     )}" target="_blank" rel="noopener noreferrer" class="btn-primary">${
       ICONS.mail
     }<span>Email me</span></a>` +
-    `<a href="${esc(
-      mailtoUrl
-    )}" class="btn-outline" data-copy-email-toast="${esc(
-      profile.email
-    )}"><span>Mail App</span></a>` +
     profile.links
       .map((l) =>
         isRealUrl(l.url)
