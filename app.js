@@ -180,11 +180,9 @@
             link.id
           )}<span>${esc(link.label)}</span></a>`;
         }
-        return `<button type="button" class="social-link is-placeholder" data-placeholder-msg="${esc(
-          link.placeholderHint
-        )}" title="${esc(link.placeholderHint)}">${linkIcon(link.id)}<span>${esc(
-          link.label
-        )}</span><span class="placeholder-dot" aria-hidden="true"></span></button>`;
+        return `<span class="social-link" style="cursor:default">${linkIcon(
+          link.id
+        )}<span>${esc(link.label)}</span></span>`;
       })
       .join("") +
     `<a href="mailto:${esc(profile.email)}" class="social-link" data-copy-email-toast="${esc(profile.email)}">${
@@ -195,11 +193,6 @@
     }<span>${esc(profile.phoneDisplay)}</span></a>`;
 
   socialRow.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-placeholder-msg]");
-    if (btn) {
-      showToast(btn.getAttribute("data-placeholder-msg"));
-      return;
-    }
     const mailLink = e.target.closest("[data-copy-email-toast]");
     if (mailLink) {
       copyText(mailLink.getAttribute("data-copy-email-toast"), null, "Email");
@@ -537,19 +530,14 @@
             )}" target="_blank" rel="noopener noreferrer" class="btn-outline">${linkIcon(
               l.id
             )}<span>${esc(l.label)}</span></a>`
-          : `<button type="button" class="btn-outline" data-placeholder-msg="${esc(
-              l.placeholderHint
-            )}">${linkIcon(l.id)}<span>${esc(l.label)}</span></button>`
+          : `<span class="btn-outline" style="cursor:default;pointer-events:none">${linkIcon(
+              l.id
+            )}<span>${esc(l.label)}</span></span>`
       )
       .join("") +
     `<button type="button" class="btn-outline" data-open-resume>Résumé ${ICONS.arrowUpRight}</button>`;
 
   contactActions.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-placeholder-msg]");
-    if (btn) {
-      showToast(btn.getAttribute("data-placeholder-msg"));
-      return;
-    }
     const mailLink = e.target.closest("[data-copy-email-toast]");
     if (mailLink) {
       copyText(mailLink.getAttribute("data-copy-email-toast"), null, "Email");

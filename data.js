@@ -51,20 +51,17 @@ window.PORTFOLIO_DATA = {
       {
         id: "linkedin",
         label: "LinkedIn",
-        url: "https://www.linkedin.com/in/laksh-dayani/",
-        placeholderHint: "Add your LinkedIn URL in data.js"
+        url: "https://www.linkedin.com/in/laksh-dayani/"
       },
       {
         id: "github",
         label: "GitHub",
-        url: "https://github.com/Lakshdayani09",
-        placeholderHint: "Add your GitHub URL in data.js"
+        url: "https://github.com/Lakshdayani09"
       },
       {
         id: "leetcode",
         label: "LeetCode",
-        url: "", // PLACEHOLDER: e.g. "https://leetcode.com/u/your-username"
-        placeholderHint: "Add your LeetCode URL in data.js"
+        url: ""
       }
     ]
   },
