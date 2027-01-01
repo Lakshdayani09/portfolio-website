@@ -23,10 +23,10 @@ window.PORTFOLIO_DATA = {
     headshotUrl: "assets/headshot.jpg",
     resumePdfUrl: "", // e.g. "assets/Laksh_Dayani_Resume.pdf"
     objective:
-      "Computer Engineering graduate with hands-on Python, Django and Android development experience and a good grounding in data structures and problem solving, with a deployed RAG-based resume analyzer and a voice desk AI agent in progress. Seeking an AI Agent & Automation Engineer role to build reliable automation for real business problems.",
+      "Computer Engineering graduate with hands-on Python, Django and Android development experience and a good grounding in data analysis and problem solving, with a deployed RAG-based resume analyzer and a voice desk AI agent. Seeking an AI Agent & Automation Engineer role to build reliable automation for real business problems.",
     aboutTitle: "Engineer building reliable AI automation & systems.",
     aboutParagraphs: [
-      "Computer Engineering graduate with hands-on Python, Django and Android development experience and a good grounding in data structures and problem solving, with a deployed RAG-based resume analyzer and a voice desk AI agent in progress. Seeking an AI Agent & Automation Engineer role to build reliable automation for real business problems.",
+      "Computer Engineering graduate with hands-on Python, Django and Android development experience and a good grounding in data analysis and problem solving, with a deployed RAG-based resume analyzer and a voice desk AI agent. Seeking an AI Agent & Automation Engineer role to build reliable automation for real business problems.",
       "Across PD Avenue pvt ltd and Marquee Solution in Surat, Gujarat, I have built web applications with Python and Django and maintained live production Android applications—including the GoldiCash Reward App—integrating RESTful APIs with Retrofit and optimizing performance and security with ProGuard.",
       "Today I focus on production-ready AI agents and retrieval pipelines: deterministic booking guardrails in code for bilingual voice receptionists (Vaani Desk), and containerized RAG evaluation APIs powered by Gemini, ChromaDB, FastAPI, Docker, and Render."
     ],
@@ -88,7 +88,7 @@ window.PORTFOLIO_DATA = {
       role: "Mobile Application Developer",
       company: "PD Avenue pvt ltd",
       location: "Surat, Gujarat",
-      dates: "Aug 2025 - July 2026",
+      dates: "Jan 2026 - Dec 2026",
       bullets: [
         "Worked as an Android Developer on multiple live production applications, including the GoldiCash Reward App.",
         "Developed and maintained Android apps using Java, integrating RESTful APIs with Retrofit for real-time data handling.",
@@ -110,7 +110,7 @@ window.PORTFOLIO_DATA = {
       role: "Software Developer",
       company: "Marquee Solution",
       location: "Surat, Gujarat",
-      dates: "May 2024 - June 2025",
+      dates: "Nov 2024 - Dec 2025",
       bullets: [
         "Developed web applications using Python and the Django framework."
       ],
