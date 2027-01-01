@@ -123,32 +123,34 @@ window.PORTFOLIO_DATA = {
       id: "vaani-desk",
       title: "Vaani Desk",
       category: "AI & ML",
-      badge: "In Progress",
+      badge: "GitHub",
       summary:
-        "Voice AI receptionist that answers business queries and books, reschedules and cancels appointments in English and Hindi, with deterministic booking guardrails kept in code.",
+        "Bilingual (English & Hindi) voice AI receptionist with RAG over uploaded business documents, deterministic SQLite booking guardrails in code, Docker support, and automated evaluation.",
       tech: [
         "Python",
         "Gemini",
         "Function Calling",
+        "RAG (NumPy)",
         "edge-tts",
         "SQLite",
+        "Docker",
         "JavaScript"
       ],
       bullets: [
-        "Building a voice AI receptionist that answers business queries and books, reschedules and cancels appointments in English and Hindi.",
-        "Kept booking rules in code: changes are saved only after the caller confirms, and unsaved “booked” claims from the model are blocked.",
-        "Created a web studio to configure agents for clinics, salons and restaurants, with hands-free voice detection, interruption, sentence-by-sentence audio replies and call analytics.",
-        "Wrote 12 offline tests covering booking rules, database transactions and the voice pipeline."
+        "Built a bilingual voice AI receptionist that answers business queries from uploaded PDF/text documents (NumPy cosine-similarity RAG) and books, reschedules, and cancels appointments in English and Hindi.",
+        "Kept booking rules in code with SQLite unique constraints: changes are saved only after caller confirmation, blocking unsaved model claims and double bookings.",
+        "Created a web studio with hands-free voice activity detection, barge-in interruption, sentence-by-sentence edge-tts audio replies, validated JSON call summaries, and call analytics.",
+        "Added Docker/Compose deployment, Cloudflare quick-tunnel sharing, offline pytest suites, and an automated evaluation harness (10/10 cases passing, 2.04s average latency)."
       ],
       metrics: [
-        { value: "12", label: "Offline tests" },
+        { value: "10/10", label: "Eval pass rate" },
         { value: "EN & HI", label: "Bilingual voice" },
-        { value: "3", label: "Studio verticals" }
+        { value: "2.04s", label: "Avg search + reply" }
       ],
       links: {
         github: "https://github.com/Lakshdayani09/VaaniDesk-Agent",
         liveApi: "", // Optional live studio URL
-        demoVideo: "" // Demo video coming soon
+        demoVideo: "assets/vaanidesk-demo.mp4"
       }
     },
     {
